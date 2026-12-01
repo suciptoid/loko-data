@@ -1,8 +1,59 @@
 {
   "format": 1,
-  "base_checkpoint": "2026-11-02",
-  "base_stamp": "68671c31a79caea9",
-  "base_content_hash": "b1c4805b8e465b269e3a50a4fa6188d0126be9af0493dfbe318f3fc1eca325f5",
-  "base_row_counts": {"station": 692, "train": 2632, "schedule_stop": 57028, "train_route": 2632, "rail_segment": 1508, "meta": 3},
-  "deltas": []
+  "base_checkpoint": "2026-11-25",
+  "base_stamp": "005261877ea168b2",
+  "base_content_hash": "7ee6b9c2a0e01349fb742288d0c2f6141e91b3a705c342ea339393ea9bedb64a",
+  "base_row_counts": {
+    "station": 692,
+    "train": 2632,
+    "schedule_stop": 57028,
+    "train_route": 2632,
+    "rail_segment": 1508,
+    "meta": 3
+  },
+  "deltas": [
+    {
+      "from": "2026-11-25",
+      "to": "2026-12-01",
+      "file": "deltas/2026-11-25_to_2026-12-01.sql.enc",
+      "statements": 1099,
+      "tables": {
+        "station": {
+          "deleted": 0,
+          "upserted": 0
+        },
+        "train": {
+          "deleted": 8,
+          "upserted": 62
+        },
+        "schedule_stop": {
+          "deleted": 56,
+          "upserted": 435
+        },
+        "train_route": {
+          "deleted": 8,
+          "upserted": 12
+        },
+        "rail_segment": {
+          "deleted": 0,
+          "upserted": 518
+        },
+        "meta": {
+          "deleted": 0,
+          "upserted": 0
+        }
+      },
+      "row_counts": {
+        "station": 692,
+        "train": 2636,
+        "schedule_stop": 57064,
+        "train_route": 2636,
+        "rail_segment": 1510,
+        "meta": 3
+      },
+      "content_hash": "15cb03f85cd7d9dd07f59187c4e6a73f4ece7cdcb2e1e12419caa878b80ad7be",
+      "sha256": "26c9a503d7f6f113989e1f00e4dcbb2c2606eabda8d6041234f7752c4c24f1ae",
+      "size": 329932
+    }
+  ]
 }
